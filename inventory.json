@@ -1,7 +1,7 @@
 {
   "dealership": "Tricity Mitsubishi",
-  "generated_at": "2026-11-18T21:43:01",
-  "vehicle_count": 472,
+  "generated_at": "2026-12-09T19:36:30",
+  "vehicle_count": 629,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1217,6 +1217,1262 @@
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/5f44c1dcfa5a.html",
       "condition": "used",
       "price": 34395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4ATUAA8TZ601970",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/76e182ef12dd.html",
+      "condition": "new",
+      "price": 32814.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossES - Manager Demo, Up To $3,250 Discount!",
+      "vin": "JA4ATUAA0TZ604832",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/ace1cc04a5d7.html",
+      "condition": "new",
+      "price": 30664.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossGT - Leather, 360 Cameras, Sunroof",
+      "vin": "JA4ATVAA1TZ617806",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/77292ff9edb0.html",
+      "condition": "new",
+      "price": 42464.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossGT - Multi View Cameras, Power Liftgate",
+      "vin": "JA4ATVAAXTZ615388",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/9cda8b67984b.html",
+      "condition": "new",
+      "price": 42464.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossNoir - Black Alloy Wheels, Heated Steering Wheel",
+      "vin": "JA4ATVAA5TZ618909",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/e99cbd460731.html",
+      "condition": "new",
+      "price": 40314.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossNoir - Black Alloy Wheels, Heated Steering Wheel",
+      "vin": "JA4ATVAA5TZ617713",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/3e8f42dbb8f2.html",
+      "condition": "new",
+      "price": 40614.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossNoir - Black Alloy Wheels, Heated Steering Wheel",
+      "vin": "JA4ATVAA8TZ604213",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/8e32026c3a83.html",
+      "condition": "new",
+      "price": 40214.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossNoir - Black Alloy Wheels, Heated Steering Wheel",
+      "vin": "JA4ATVAA4TZ612504",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/3f593c8fb56a.html",
+      "condition": "new",
+      "price": 40614.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossNoir - 360 Camera, Black Alloy Wheels",
+      "vin": "JA4ATVAA5TZ604394",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/15292cb4c7ad.html",
+      "condition": "new",
+      "price": 40064.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossNoir - Black Alloy Wheels, Heated Steering Wheel",
+      "vin": "JA4ATVAA2TZ616423",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/a25e5970ba7e.html",
+      "condition": "new",
+      "price": 40314.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossNoir - Black Alloy Wheels, Heated Steering Wheel",
+      "vin": "JA4ATVAA7TZ604557",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/2dba23be30dd.html",
+      "condition": "new",
+      "price": 39914.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossNoir - Black Alloy Wheels, Heated Steering Wheel",
+      "vin": "JA4ATVAAXTZ615150",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/812b0180eacc.html",
+      "condition": "new",
+      "price": 40614.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossNoir - Black Alloy Wheels, Heated Steering Wheel",
+      "vin": "JA4ATVAA8TZ603465",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/61174faec624.html",
+      "condition": "new",
+      "price": 40064.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Power Liftgate, Heated Steering Wheel",
+      "vin": "JA4ATVAAXTZ619232",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/a607a585a1bb.html",
+      "condition": "new",
+      "price": 36864.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Manager Demo, Up To $3,250 Discount!",
+      "vin": "JA4ATVAA8TZ606124",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/497d1f35c934.html",
+      "condition": "new",
+      "price": 34464.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Power Liftgate, Heated Steering Wheel",
+      "vin": "JA4ATVAA8TZ616684",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/bbcbb866d974.html",
+      "condition": "new",
+      "price": 36564.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Power Liftgate, Heated Steering Wheel",
+      "vin": "JA4ATVAA4TZ617802",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/45b525cff594.html",
+      "condition": "new",
+      "price": 36864.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4ATVAA1TZ606496",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/21e249fb931b.html",
+      "condition": "new",
+      "price": 37014.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4ATVAA5TZ628954",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/c1c9d7946b44.html",
+      "condition": "new",
+      "price": 36994.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Power Liftgate, Heated Steering Wheel",
+      "vin": "JA4ATVAA2TZ615692",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/0b4b69d5098c.html",
+      "condition": "new",
+      "price": 36864.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Power Liftgate, Heated Steering Wheel",
+      "vin": "JA4ATVAA5TZ615492",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/7ee1eb64681c.html",
+      "condition": "new",
+      "price": 36864.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Heated Steering Wheel, Power Liftgate",
+      "vin": "JA4ATVAA9TZ630447",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/cef3589de0d0.html",
+      "condition": "new",
+      "price": 38244.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Power Liftgate, Heated Steering Wheel",
+      "vin": "JA4ATVAA1TZ616686",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/94e57552cfa4.html",
+      "condition": "new",
+      "price": 37014.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Manager Demo, Up To $3,250 Discount!",
+      "vin": "JA4ATVAAXTZ604326",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/3583484d61a6.html",
+      "condition": "new",
+      "price": 34164.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Power Liftgate, Heated Steering Wheel",
+      "vin": "JA4ATVAA4TZ611806",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/d777b1759c07.html",
+      "condition": "new",
+      "price": 36864.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Power Liftgate, Heated Steering Wheel",
+      "vin": "JA4ATVAA2TZ615952",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/3ad420c9ad0f.html",
+      "condition": "new",
+      "price": 36864.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4ATVAA2TZ611321",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/abce3376dab3.html",
+      "condition": "new",
+      "price": 36864.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiEclipse CrossSE - Power Liftgate, Heated Steering Wheel",
+      "vin": "JA4ATVAA8TZ615115",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/d945e2d76f31.html",
+      "condition": "new",
+      "price": 36864.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT - Navi, 360 Cameras, 0% Financing Available",
+      "vin": "JA4J4WAB7TZ619491",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/ab63406515c0.html",
+      "condition": "new",
+      "price": 48073.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT - 360 Cameras, Navigation, 0% Financing Available",
+      "vin": "JA4J4WAB3TZ620217",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/b7d2d4d0e950.html",
+      "condition": "new",
+      "price": 48523.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT - Navi, 360 Cameras, 0% FInancing Available",
+      "vin": "JA4J4WAB0TZ619638",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/9b2dc1b2d337.html",
+      "condition": "new",
+      "price": 48073.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT - Navigation, 360 Cameras, 0% Financing Available",
+      "vin": "JA4J4WAB8TZ620956",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/ffa056c80ffc.html",
+      "condition": "new",
+      "price": 48073.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT - Navi, 360 Cameras, 0% Financing Available",
+      "vin": "JA4J4WABXTZ619078",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/e6224c8b8dd9.html",
+      "condition": "new",
+      "price": 47773.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT - Navi, 360 Cameras, 0% Financing Available",
+      "vin": "JA4J4WAB9TZ620223",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/52bd2b828355.html",
+      "condition": "new",
+      "price": 48073.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4J4WAB6TZ610880",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/76f1c41e253d.html",
+      "condition": "new",
+      "price": 48073.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB5TZ619554",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/907e67e92617.html",
+      "condition": "new",
+      "price": 50873.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WABXTZ612048",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/21792ae8745f.html",
+      "condition": "new",
+      "price": 50873.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB1TZ619227",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/8b78fb12e61f.html",
+      "condition": "new",
+      "price": 50573.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Manager Demo, Up To $5,000 Discount!",
+      "vin": "JA4J4WAB0TZ612060",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/c9f360e980c0.html",
+      "condition": "new",
+      "price": 49873.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB5TZ621434",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/ccbc03f76fef.html",
+      "condition": "new",
+      "price": 50423.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB9TZ612056",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/4ae86fd19d98.html",
+      "condition": "new",
+      "price": 50873.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB8TZ619029",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/48fb868eef73.html",
+      "condition": "new",
+      "price": 50423.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB7TZ620687",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/2b29ff4d2cd3.html",
+      "condition": "new",
+      "price": 50873.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB6TZ615819",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/d60fb1279122.html",
+      "condition": "new",
+      "price": 50423.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB1TZ616456",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/fbd06776992a.html",
+      "condition": "new",
+      "price": 50423.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB8TZ614705",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/0c31aace35ce.html",
+      "condition": "new",
+      "price": 50873.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB9TZ619931",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/02589a0e5ecc.html",
+      "condition": "new",
+      "price": 50423.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB6TZ614668",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/7b3bcf51c73c.html",
+      "condition": "new",
+      "price": 50573.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB9TZ612090",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/5b5133f59407.html",
+      "condition": "new",
+      "price": 50423.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4J4WAB1TZ614688",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/6e0789994267.html",
+      "condition": "new",
+      "price": 50573.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT - Navi, 360 Cameras, 0% Financing Available",
+      "vin": "JA4J4WAB7TZ618552",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/51a260529c2f.html",
+      "condition": "new",
+      "price": 48073.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4J4WAB9TZ619878",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/bb303eabab00.html",
+      "condition": "new",
+      "price": 48623.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4J4WAB2TZ616143",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/57f73c0579ba.html",
+      "condition": "new",
+      "price": 49073.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4J4WABXTZ610641",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/3b4c6fe7e631.html",
+      "condition": "new",
+      "price": 48623.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4J4WAB9TZ619489",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/fde2ef412e8d.html",
+      "condition": "new",
+      "price": 49073.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4J4WABXTZ615564",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/c0eb9b2d429f.html",
+      "condition": "new",
+      "price": 49523.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4J4WAB6TZ615397",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/505ef5e14fe2.html",
+      "condition": "new",
+      "price": 48623.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT - Navigation, 360 Cameras, 0% Financing Available",
+      "vin": "JA4J4WAB9TZ603258",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/d364ffe14a87.html",
+      "condition": "new",
+      "price": 48523.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT - Navi, 360 Cameras, 0% Financing Available",
+      "vin": "JA4J4WAB6TZ619496",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/a342cbad6651.html",
+      "condition": "new",
+      "price": 48523.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT - Heads Up Display, 0% Financing Available",
+      "vin": "JA4J4WAB9TZ611005",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/22f55d4c8cb3.html",
+      "condition": "new",
+      "price": 48523.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderGT - Heads Up Display, 0% Financing Available",
+      "vin": "JA4J4WABXTZ604872",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/38d5264c7196.html",
+      "condition": "new",
+      "price": 48523.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderLE - Navigation, 0% Financing Available",
+      "vin": "JA4J4VAB6TZ624367",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/5e0770d500e8.html",
+      "condition": "new",
+      "price": 43423.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderLE - Navigation, 0% Financing Available",
+      "vin": "JA4J4VAB7TZ623485",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/dfaae0a24bdb.html",
+      "condition": "new",
+      "price": 43423.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVES - Heated Seats, 0% Financing Available",
+      "vin": "JA4T5UA97TZ627565",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/f48992cb30a4.html",
+      "condition": "new",
+      "price": 51664.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVES - Heated Seats, 0% Financing Available",
+      "vin": "JA4T5UA98TZ628966",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/a8036f5c510e.html",
+      "condition": "new",
+      "price": 48814.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVES - Heated Seats, 0% Financing Available",
+      "vin": "JA4T5UA93TZ627627",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/6a69640cc73e.html",
+      "condition": "new",
+      "price": 51664.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVES - Heated Seats, 0% Financing Available",
+      "vin": "JA4T5UA90TZ628735",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/7995c7bf28ca.html",
+      "condition": "new",
+      "price": 48514.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVES - Heated Seats, 0% Financing Available",
+      "vin": "JA4T5UA90TZ627021",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/ee0766e1fced.html",
+      "condition": "new",
+      "price": 51814.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVES - Heated Seats, 0% Financing Available",
+      "vin": "JA4T5UA93TZ628230",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/8cac610a6b22.html",
+      "condition": "new",
+      "price": 48514.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVES - Heated Seats, 0% Financing Available",
+      "vin": "JA4T5UA93TZ627885",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/27f915c2238b.html",
+      "condition": "new",
+      "price": 51514.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVES - Heated Seats, 0% Financing Available",
+      "vin": "JA4T5UA90TZ628265",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/d0c1e960266b.html",
+      "condition": "new",
+      "price": 48964.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT - Heads Up Display, 0% Financing Available",
+      "vin": "JA4T5WA9XTZ627474",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/d4b716439f32.html",
+      "condition": "new",
+      "price": 60564.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT -Navigation, 360 Cameras, 0% Financing Available",
+      "vin": "JA4T5WA94TZ617166",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/d98f97b262b3.html",
+      "condition": "new",
+      "price": 60564.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT - Head Up Display, Up To $10,000 Discount!",
+      "vin": "JA4T5WA94TZ609732",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/bb158b66cd4e.html",
+      "condition": "new",
+      "price": 56014.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT - Head Up Display, Up To $10,000 Discount!",
+      "vin": "JA4T5WA96TZ610574",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/21597a8bf20e.html",
+      "condition": "new",
+      "price": 56014.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4T5WA99TZ628745",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/79b28e33f680.html",
+      "condition": "new",
+      "price": 61664.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT - Navi, 360 Cameras, 0% Financing Available",
+      "vin": "JA4T5WA90TZ625152",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/b4f310e96943.html",
+      "condition": "new",
+      "price": 60564.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Manager Demo, Up To $10,000 Discount!",
+      "vin": "JA4T5WA92TZ611110",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/064aeaa1a7be.html",
+      "condition": "new",
+      "price": 58464.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA94TZ627857",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/c44a399fe158.html",
+      "condition": "new",
+      "price": 63464.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Manager Demo, Up To $10,000 Discount!",
+      "vin": "JA4T5WA91TZ618047",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/d89e2a624aef.html",
+      "condition": "new",
+      "price": 58464.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA96TZ627455",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/9f518d1aa248.html",
+      "condition": "new",
+      "price": 63014.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA90TZ627113",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/56992ebd354d.html",
+      "condition": "new",
+      "price": 63164.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA98TZ626792",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/27b187747170.html",
+      "condition": "new",
+      "price": 63164.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA90TZ627516",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/0dac2501ed68.html",
+      "condition": "new",
+      "price": 63014.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA98TZ626291",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/38ab38ebbff2.html",
+      "condition": "new",
+      "price": 63164.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA97TZ627447",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/74583c9bcb1c.html",
+      "condition": "new",
+      "price": 63014.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA92TZ625587",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/3027f0aad32b.html",
+      "condition": "new",
+      "price": 63014.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA92TZ627503",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/90f115812ee9.html",
+      "condition": "new",
+      "price": 63014.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Manager Demo, Up To $10,000 Discount!",
+      "vin": "JA4T5WA92TZ618848",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/cd5d49f58cd0.html",
+      "condition": "new",
+      "price": 58164.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA93TZ626151",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/3bb8fdefbd6f.html",
+      "condition": "new",
+      "price": 63164.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA98TZ611127",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/e44073bc28ac.html",
+      "condition": "new",
+      "price": 63464.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA99TZ627479",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/fe7a8b5aca94.html",
+      "condition": "new",
+      "price": 63014.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVNoir - Black Alloy Wheels, 0% Financing Available",
+      "vin": "JA4T5WA91TZ625581",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/06eab586ae68.html",
+      "condition": "new",
+      "price": 63014.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4T5WA90TZ624910",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/a52dba93ee10.html",
+      "condition": "new",
+      "price": 61814.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4T5WA93TZ627459",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/d26a56ef9e1e.html",
+      "condition": "new",
+      "price": 61214.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT Premium - Massage Seats, 0% Financing Available",
+      "vin": "JA4T5WA98TZ617171",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/5a8f37f02c61.html",
+      "condition": "new",
+      "price": 61664.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4T5WA96TZ627973",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/61c858793310.html",
+      "condition": "new",
+      "price": 61664.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4T5WA91TZ627444",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/02dd740db768.html",
+      "condition": "new",
+      "price": 61814.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4T5WA92TZ625122",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/1526d53ef9c3.html",
+      "condition": "new",
+      "price": 61214.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT Premium - Massage Seats, 0% Financing Available",
+      "vin": "JA4T5WA92TZ607820",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/a68f2bb89893.html",
+      "condition": "new",
+      "price": 61214.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT Premium - Manager Demo, Up To $10,000 Discount!",
+      "vin": "JA4T5WA99TZ616031",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/5b6e8eb18ece.html",
+      "condition": "new",
+      "price": 56364.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT Premium - Ventilated Seats, 0% Financing Available",
+      "vin": "JA4T5WA95TZ626457",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/1667386b3cb6.html",
+      "condition": "new",
+      "price": 61664.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVGT Premium - Manager Demo, Up To $10,000 Discount!",
+      "vin": "JA4T5WA94TZ608323",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/cef1fd800ddc.html",
+      "condition": "new",
+      "price": 56664.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVLE - Navigation, 0% Financing Available",
+      "vin": "JA4T5VA91TZ608581",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/dcd266c0f008.html",
+      "condition": "new",
+      "price": 56764.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVSE - Power Liftgate, 0% Financing Available",
+      "vin": "JA4T5VA90TZ627221",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/c3e1d5861173.html",
+      "condition": "new",
+      "price": 54114.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVSE - Manager Demo, Up To $10,000 Discount!",
+      "vin": "JA4T5VA90TZ624982",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/9c48fb6fe38b.html",
+      "condition": "new",
+      "price": 47114.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVSE - Power Liftgate, 0% Financing Available",
+      "vin": "JA4T5VA91TZ627003",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/4bfd1ca638d6.html",
+      "condition": "new",
+      "price": 54414.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlander PHEVSEL - Power Liftgate, 0% Financing Available",
+      "vin": "JA4T5VA99TZ608909",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/598a5dc437b5.html",
+      "condition": "new",
+      "price": 59564.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiOutlanderSEL - Power Liftgate, 0% Financing Available",
+      "vin": "JA4J4VAB0TZ619875",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/5795c3698b86.html",
+      "condition": "new",
+      "price": 46573.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRES AWC - Off Road Edition",
+      "vin": "JA4AJUAU3TU601243",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/bff811b558bd.html",
+      "condition": "new",
+      "price": 31523.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRES AWC - Manager Demo, Up To $5,000 Discount!",
+      "vin": "JA4AJUAU8TU601674",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/d21f63b23666.html",
+      "condition": "new",
+      "price": 26223.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRES AWC - Manager Demo, Up To $5,000 Discount!",
+      "vin": "JA4AJUAU7TU602525",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/19d65b3d648e.html",
+      "condition": "new",
+      "price": 26523.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRES AWC - Manager Demo, Up To $5,000 Discount!",
+      "vin": "JA4AJUAU1TU608059",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/b6ef6a3103f1.html",
+      "condition": "new",
+      "price": 26673.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRES AWC - Manager Demo, Up To $5,000 Discount!",
+      "vin": "JA4AJUAUXTU601675",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/d9049350a0b6.html",
+      "condition": "new",
+      "price": 26223.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRGT - Leather, Panoramic Moonroof, Heated Steering",
+      "vin": "JA4AJVAW1TU601426",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/7fc1bf0c4ada.html",
+      "condition": "new",
+      "price": 39473.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRGT - Leather, Panoramic Moonroof, Heated Steering",
+      "vin": "JA4AJVAW2TU601192",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/63336ae4c2f6.html",
+      "condition": "new",
+      "price": 39773.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRSE AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJVAW9TU608236",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/9b1747c3ee54.html",
+      "condition": "new",
+      "price": 32773.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRSE AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJVAW1TU606061",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/c5f6feb906ed.html",
+      "condition": "new",
+      "price": 32923.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRSE AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJVAW3TU601699",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/88b3c1ebb5fa.html",
+      "condition": "new",
+      "price": 32923.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRSE AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJVAW5TU604636",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/022afbdb31e0.html",
+      "condition": "new",
+      "price": 32623.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRSE AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJVAW4TU607169",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/f874012f98ed.html",
+      "condition": "new",
+      "price": 32623.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026MitsubishiRVRSEL - Heated Steering Wheel, Heated Seats",
+      "vin": "JA4AJVAW0TU600252",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/3297fbc59c5c.html",
+      "condition": "new",
+      "price": 35273.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiEclipse SportbackSportback EV - 3D Multi View Camera System",
+      "vin": "JN1MZ2HB0VM401978",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/ee398b47df21.html",
+      "condition": "new",
+      "price": 53353.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiEclipse SportbackEclipse Sportback EV - 3D Multi View Camera System",
+      "vin": "JN1MZ2HB9VM401767",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/3c340ea8373f.html",
+      "condition": "new",
+      "price": 53653.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiEclipse SportbackSportback EV Tech Package - Leather, Navigation",
+      "vin": "JN1MZ2HB1VM401620",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/9e8b4876b08d.html",
+      "condition": "new",
+      "price": 58753.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4J4UAB6VZ603452",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/45b5b2df4afb.html",
+      "condition": "new",
+      "price": 41753.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4J4UAB4VZ601800",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/306fc7f3b07b.html",
+      "condition": "new",
+      "price": 42053.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4J4UAB6VZ601720",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/046f4fd7a843.html",
+      "condition": "new",
+      "price": 42053.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4J4UAB4VZ602588",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/e8c19680a327.html",
+      "condition": "new",
+      "price": 41753.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4J4UAB9VZ601758",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/b0998a9089fa.html",
+      "condition": "new",
+      "price": 41753.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderGT - Navi, 360 Cameras, Head Up Display",
+      "vin": "JA4J4WAB2VZ601080",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/c65e35f1fa5f.html",
+      "condition": "new",
+      "price": 53903.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderGT Premium - Ventilated Seats, Navi, 360 Cameras",
+      "vin": "JA4J4WAB8VZ600841",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/ce259eced04b.html",
+      "condition": "new",
+      "price": 54453.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderLE - Navigation, Power Liftgate, Sunroof",
+      "vin": "JA4J4VAB6VZ600489",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/4c955aefe1f2.html",
+      "condition": "new",
+      "price": 47753.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderLE - Navigation, Power Liftgate, Sunroof",
+      "vin": "JA4J4VAB6VZ600525",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/e8830aa82c83.html",
+      "condition": "new",
+      "price": 47603.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderSE - Heated Steering Wheel, Power Liftgate",
+      "vin": "JA4J4VAB2VZ602580",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/f5531336a5fc.html",
+      "condition": "new",
+      "price": 44503.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderSE - Power Liftgate, Heated Steering Wheel",
+      "vin": "JA4J4VAB7VZ601134",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/ceae497c969e.html",
+      "condition": "new",
+      "price": 44953.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderSE - Power Liftgate, Heated Steering Wheel",
+      "vin": "JA4J4VAB4VZ601091",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/5c2df34432c5.html",
+      "condition": "new",
+      "price": 44653.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiOutlanderSEL - Power Liftgate, Sunroof, Ventilated Seats",
+      "vin": "JA4J4VAB2VZ601221",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/41fe9f27ad84.html",
+      "condition": "new",
+      "price": 50753.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJUAU2VU602564",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/e601d60a0e57.html",
+      "condition": "new",
+      "price": 31224.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AHUAU0VU603238",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/f9982114ec0a.html",
+      "condition": "new",
+      "price": 28674.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AHUAU7VU603916",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/f6205ba0ddc2.html",
+      "condition": "new",
+      "price": 29224.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJUAU2VU604038",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/dd5d7451e2d9.html",
+      "condition": "new",
+      "price": 31224.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJUAU8VU603119",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/9d49f038139a.html",
+      "condition": "new",
+      "price": 31374.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJUAU3VU603917",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/fd6362928630.html",
+      "condition": "new",
+      "price": 31374.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AHUAU8VU603570",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/28246f7c6c66.html",
+      "condition": "new",
+      "price": 28924.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AHUAUXVU604073",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/47b5e86ac08b.html",
+      "condition": "new",
+      "price": 29374.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJUAU4VU603778",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/21de6951c5f7.html",
+      "condition": "new",
+      "price": 31224.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AHUAU3VU603590",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/4e4426ec9c23.html",
+      "condition": "new",
+      "price": 28924.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJUAU9VU602447",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/f58f4c43f887.html",
+      "condition": "new",
+      "price": 31224.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJUAU4VU604039",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/825979934760.html",
+      "condition": "new",
+      "price": 31224.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJUAU3VU601150",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/f73ae4fed8da.html",
+      "condition": "new",
+      "price": 31224.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES - Heated Seats, Employee Pricing!",
+      "vin": "JA4AHUAU4VU603209",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/c9f92d459101.html",
+      "condition": "new",
+      "price": 29374.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AHUAU9VU604047",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/ef456ef968c3.html",
+      "condition": "new",
+      "price": 29224.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES AWC - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJUAU3VU603674",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/ec2bbe8f47f3.html",
+      "condition": "new",
+      "price": 31074.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AHUAU6VU603194",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/38c2785e8d60.html",
+      "condition": "new",
+      "price": 29374.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRES - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AHUAU7VU603785",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/4f2a9b15ab71.html",
+      "condition": "new",
+      "price": 29374.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027MitsubishiRVRSE - Heated Seats, Apple CarPlay, Android Auto",
+      "vin": "JA4AJVAW0VU601811",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/new/ae05fe81fcc6.html",
+      "condition": "new",
+      "price": 33724.0,
       "price_currency": "CAD"
     },
     {
