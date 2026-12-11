@@ -1,7 +1,7 @@
 {
   "dealership": "Tricity Mitsubishi",
-  "generated_at": "2026-12-09T19:36:30",
-  "vehicle_count": 629,
+  "generated_at": "2026-12-10T18:46:53",
+  "vehicle_count": 633,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -27,6 +27,22 @@
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/5714d5bee1eb.html",
       "condition": "used",
       "price": 12395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018AudiQ7Technik - Heated and Ventilated Seats, Sunroof",
+      "vin": "WA1WAAF73JD004288",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/1521c569d38a.html",
+      "condition": "used",
+      "price": 22395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018AudiRS 7 Sportback Performance",
+      "vin": "WUAWRAFC7JN901056",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/e5793979fb8a.html",
+      "condition": "used",
+      "price": 72395.0,
       "price_currency": "CAD"
     },
     {
@@ -139,6 +155,14 @@
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/b6f7769a0452.html",
       "condition": "used",
       "price": 34395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019VolkswagenTiguanTrendline - One Owner, Local BC Car, Heated Seats",
+      "vin": "3VV0B7AX0KM173811",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/b4fc8b64bcd5.html",
+      "condition": "used",
+      "price": 18395.0,
       "price_currency": "CAD"
     },
     {
@@ -334,6 +358,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022GMCSierra 1500AT4 - Ventilated Seats, Sunroof, 360 Cameras",
+      "vin": "3GTUUEETXNG551156",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/0b47a0296ac9.html",
+      "condition": "used",
+      "price": 56395.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022JeepGladiatorRubicon - Cold Weather Package, Manager Demo",
       "vin": "1C6JJTBM0NL178720",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/8141e270a096.html",
@@ -390,6 +422,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022MitsubishiEclipse CrossES - No Accidents, Apple CarPlay, Android Auto",
+      "vin": "JA4ATUAA8NZ604578",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/350cde0ad73b.html",
+      "condition": "used",
+      "price": 18395.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022MitsubishiEclipse CrossSE - Apple CarPlay, Android Auto, Heated Seats",
       "vin": "JA4ATVAA6NZ609090",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/b0f3aff732a1.html",
@@ -438,6 +478,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023Audie-tron GT",
+      "vin": "WAUCJBFW7P7001405",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/4e3e9c267bae.html",
+      "condition": "used",
+      "price": 72395.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023AudiQ5Technik - Sunroof, Navigation, 360 Cameras",
       "vin": "WA1FAAFY3P2091123",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/c327c7488a14.html",
@@ -454,6 +502,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023BMW5 SeriesxDrive 530e - No Accidents, One Owner, Navigation",
+      "vin": "WBA33AG01PCL82450",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/6526637645fb.html",
+      "condition": "used",
+      "price": 46395.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023BMWi4eDrive35 - Navigation, Parking Sensors",
       "vin": "WBY43AW00PFP45326",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/5ad88890b8a5.html",
@@ -467,6 +523,14 @@
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/429c5b8f272a.html",
       "condition": "used",
       "price": 58395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023BMWiXxDrive40 - One Owner, Navigation, Parking Sensors",
+      "vin": "WB513CF04PCK69336",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/e1672d3b5a5a.html",
+      "condition": "used",
+      "price": 60395.0,
       "price_currency": "CAD"
     },
     {
@@ -518,6 +582,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023FordF-150 LightningLariat - No Accidents, Leather, Heated Seats",
+      "vin": "1FTVW1EL8PWG12161",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/92dc67c3fb1e.html",
+      "condition": "used",
+      "price": 66395.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023HyundaiElantraPreferred - Heated Steering Wheel, Heated Seats",
       "vin": "KMHLM4AG4PU562261",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/98fa4ffd4ced.html",
@@ -563,6 +635,14 @@
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/11455988a77a.html",
       "condition": "used",
       "price": 61395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023Mercedes-BenzEQS",
+      "vin": "W1KCG4EB7PA040712",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/71f51d7b76a5.html",
+      "condition": "used",
+      "price": 74395.0,
       "price_currency": "CAD"
     },
     {
@@ -646,6 +726,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024ChevroletSilverado 1500High Country - Ventilated Seats, Sunroof, Navigation",
+      "vin": "1GCUDJE86RZ127693",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/7e7eab12a4b5.html",
+      "condition": "used",
+      "price": 62395.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024FordBronco SportBig Bend - Power Liftgate, Heated Seats, BlueTooth",
       "vin": "3FMCR9B65RRE86435",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/18802d911787.html",
@@ -710,11 +798,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024Mercedes-BenzSprinter Cargo Van2500 - Air Conditioning",
+      "vin": "W1Y4KBHY7RP637033",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/87720f53cad0.html",
+      "condition": "used",
+      "price": 58395.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024MitsubishiOutlanderLE - Navigation, Power Liftgate, Sunroof",
       "vin": "JA4J4VA85RZ604107",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/c6d24c6de885.html",
       "condition": "used",
       "price": 25288.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024MitsubishiOutlander PHEVNoir - Sunroof, Navigation, 360 Cameras",
+      "vin": "JA4T5WA97RZ623245",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/f360bed680ff.html",
+      "condition": "used",
+      "price": 42395.0,
       "price_currency": "CAD"
     },
     {
@@ -734,6 +838,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024MitsubishiRVR",
+      "vin": "JA4AJUAU4RU609196",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/8dbe1124d9fd.html",
+      "condition": "used",
+      "price": 22395.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024NissanKicksSV - No Accidents, Heated Seats, BlueTooth",
       "vin": "3N1CP5CV9RL568604",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/05eb1ba2016f.html",
@@ -747,6 +859,14 @@
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/9bdeacc4791f.html",
       "condition": "used",
       "price": 32288.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024NissanSentraSV - Heated Seats, Dual Climate Control",
+      "vin": "3N1AB8CV6RY367396",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/fc10a76ba987.html",
+      "condition": "used",
+      "price": 22395.0,
       "price_currency": "CAD"
     },
     {
@@ -867,6 +987,14 @@
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/5f89e7647cba.html",
       "condition": "used",
       "price": 35288.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025KiaSeltosEX - Leather, Heated Steering Wheel",
+      "vin": "KNDEUCAA4S7701234",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/d472ee003e21.html",
+      "condition": "used",
+      "price": 29395.0,
       "price_currency": "CAD"
     },
     {
@@ -1012,6 +1140,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025NissanRogueSV - Sunroof, Heated Steering Wheel",
+      "vin": "JN8BT3BB2SW163057",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/211105846d0c.html",
+      "condition": "used",
+      "price": 30395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025NissanRogueSV - Heated Steering Wheel, Power Liftgate",
+      "vin": "JN8BT3BB2SW423540",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/0ba986de0e7b.html",
+      "condition": "used",
+      "price": 29395.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025NissanRogue",
       "vin": "JN8BT3BB9SW428279",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/250034665ae6.html",
@@ -1073,6 +1217,14 @@
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/148f507845c8.html",
       "condition": "used",
       "price": 38395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025ToyotaRAV4Trail - No Accidents, One Owner, Leather",
+      "vin": "2T3J1RFV5SW578490",
+      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/26b58aa21397.html",
+      "condition": "used",
+      "price": 47395.0,
       "price_currency": "CAD"
     },
     {
@@ -2727,17 +2879,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Mitsubishi RVR ",
-      "vin": "JA4AJ4AW7LU603790",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/f9ec2cc1877c.html",
-      "year": 2020,
-      "make": "Mitsubishi",
-      "model": "RVR",
-      "condition": "used",
-      "price": 15995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Nissan Pathfinder SL Premium - Navigation, 360 Cameras, Sunroof",
       "vin": "5N1DR2CM9LC589601",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/9c15d4e834c0.html",
@@ -3649,17 +3790,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Venue Preferred - Heated Steering Wheel, Heated Seats",
-      "vin": "KMHRC8A31SU388692",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/98bb5736f0e9.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "used",
-      "price": 22995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Jeep Grand Cherokee 4xe - 1 Owner, Navigation, Adaptive Cruise Control",
       "vin": "1C4RJYA68S8639382",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/11ad9836cc21.html",
@@ -3693,28 +3823,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Sportage X-Line Limited - 1 Owner, Ventilated Seats",
-      "vin": "KNDPXCDF4S7405539",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/78eb9f252d6c.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 37995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mercedes-Benz CLA Coupe 250 - No Accidents, Sunroof, Navi, Heated Seats",
-      "vin": "W1K5J4HB5SN531707",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/cc8cd68ad501.html",
-      "year": 2025,
-      "make": "Mercedes-Benz",
-      "model": "CLA",
-      "condition": "used",
-      "price": 32995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Mercedes-Benz CLA Coupe Others",
       "vin": "W1K5J4HB5SN533442",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/b8df7222f833.html",
@@ -3726,17 +3834,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mitsubishi Eclipse Cross SE - No Accidents, 1 Owner, Heated Steering Wheel",
-      "vin": "JA4ATVAA2SZ620969",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/e8b4df255458.html",
-      "year": 2025,
-      "make": "Mitsubishi",
-      "model": "Eclipse Cross",
-      "condition": "used",
-      "price": 31995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Mitsubishi Eclipse Cross ES",
       "vin": "JA4ATUAA3SZ620778",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/27932a7a8c34.html",
@@ -3745,17 +3842,6 @@
       "model": "Eclipse Cross",
       "condition": "used",
       "price": 24995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mitsubishi Outlander GT Premium - No Accidents, 1 Owner, 360 Cams, Navi",
-      "vin": "JA4J4WA89SZ618457",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/80bfda1dc429.html",
-      "year": 2025,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "used",
-      "price": 38995.0,
       "price_currency": "CAD"
     },
     {
@@ -3803,39 +3889,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Kicks Play SV - Heated Seats, BlueTooth, Cruise Control",
-      "vin": "3N1CP5CV9SL472204",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/0e1bb0db7052.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 23995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Kicks Play SV - Heated Seats, Adaptive Cruise Control",
-      "vin": "3N1CP5CVXSL487617",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/da4c6df3b52f.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 23995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Kicks Play SV - Heated Seats, BlueTooth, Cruise Control",
-      "vin": "3N1CP5CV3SL477074",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/deb37579641b.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 23995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Nissan Kicks S",
       "vin": "3N8AP6BB1SL373169",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/c09c0c602158.html",
@@ -3877,50 +3930,6 @@
       "model": "Sentra",
       "condition": "used",
       "price": 22995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Versa SV - Heated Seats, BlueTooth, Cruise Control",
-      "vin": "3N1CN8EV8SL840585",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/2cbc1c78a4ca.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Versa",
-      "condition": "used",
-      "price": 22995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Versa SV - Heated Seats, BlueTooth, Cruise Control",
-      "vin": "3N1CN8EV7SL863369",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/7cf287594819.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Versa",
-      "condition": "used",
-      "price": 21995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Polestar 3 Launch Edition - No Accidents, Navi, Manager Demo",
-      "vin": "YSREA3YB3SB021974",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/482153ddae84.html",
-      "year": 2025,
-      "make": "Polestar",
-      "model": "3 Launch Edition - No Accidents, Navi, Manager Demo",
-      "condition": "used",
-      "price": 64995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Polestar 3 Launch Edition - Navigation, 360 Cameras",
-      "vin": "YSREA3YB6SB022410",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/a57cefd726ec.html",
-      "year": 2025,
-      "make": "Polestar",
-      "model": "3 Launch Edition - Navigation, 360 Cameras",
-      "condition": "used",
-      "price": 64995.0,
       "price_currency": "CAD"
     },
     {
@@ -4034,17 +4043,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Preferred - Heated Steering Wheel, Manager Demo",
-      "vin": "KM8JBCDE6TU458009",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/205294f6b637.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "used",
-      "price": 33995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mitsubishi Eclipse Cross SE - No Accidents, 1 Owner, Heated Steering Wheel",
       "vin": "JA4ATVAA1TZ617398",
       "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/724fd3015c7f.html",
@@ -4075,17 +4073,6 @@
       "model": "RVR",
       "condition": "used",
       "price": 31995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi RVR ES - No Accidents, 1 Owner, Heated Seats",
-      "vin": "JA4AHUAU0TU604953",
-      "url": "https://willyml1979-dotcom.github.io/tricity-mitsubishi-mirror/used/3322ee31f604.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "RVR",
-      "condition": "used",
-      "price": 26995.0,
       "price_currency": "CAD"
     },
     {
